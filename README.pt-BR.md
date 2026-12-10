@@ -50,7 +50,7 @@ O download da MomAI é gratuito. Provedores em nuvem são opcionais e podem cobr
 
 <sub>Capturas reais do app rodando, agrupadas: chat (cima à esquerda), notas (cima à direita), agenda (baixo à esquerda) e loja (baixo à direita).</sub>
 
-<p align="center"><img src="assets/screenshots/grouped.jpg" width="880" alt="Chat, notas, agenda e loja da MomAI"></p>
+<p align="center"><img src="assets/screenshots/grouped-pt.jpg" width="880" alt="Chat, notas, agenda e loja da MomAI"></p>
 
 ## Extensões oficiais
 
