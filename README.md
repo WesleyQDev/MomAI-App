@@ -42,9 +42,18 @@ MomAI is free to download. Cloud providers charge by their own pricing, and some
 
 ## See it in action
 
-[![Watch the MomAI demo](assets/demo-cover.svg)](https://www.youtube.com/watch?v=qMNFRyFCZuY)
+[![Watch the MomAI demo](assets/demo-cover.png)](https://www.youtube.com/watch?v=qMNFRyFCZuY)
 
 <sub>Demo in Portuguese.</sub>
+
+## Screenshots
+
+<sub>Chat, notes, agenda and the store, at the app window size (880 x 670).</sub>
+
+<p align="center"><img src="assets/screenshots/chat.png" width="760" alt="MomAI chat"></p>
+<p align="center"><img src="assets/screenshots/notes.png" width="760" alt="MomAI notes"></p>
+<p align="center"><img src="assets/screenshots/agenda.png" width="760" alt="MomAI agenda"></p>
+<p align="center"><img src="assets/screenshots/store.png" width="760" alt="MomAI store"></p>
 
 ## Official extensions
 
