@@ -42,18 +42,15 @@ O download da MomAI é gratuito. Provedores em nuvem são opcionais e podem cobr
 
 ## Veja em ação
 
-[![Assista à demonstração da MomAI](assets/demo-cover.png)](https://www.youtube.com/watch?v=qMNFRyFCZuY)
+[![Assista à demonstração da MomAI](assets/demo-cover.jpg)](https://www.youtube.com/watch?v=qMNFRyFCZuY)
 
 <sub>Demonstração em português.</sub>
 
 ## Telas
 
-<sub>Chat, notas, agenda e loja, no tamanho da janela do app (880 x 670).</sub>
+<sub>Capturas reais do app rodando, agrupadas: chat (cima à esquerda), notas (cima à direita), agenda (baixo à esquerda) e loja (baixo à direita).</sub>
 
-<p align="center"><img src="assets/screenshots/chat.png" width="760" alt="Chat da MomAI"></p>
-<p align="center"><img src="assets/screenshots/notes.png" width="760" alt="Notas da MomAI"></p>
-<p align="center"><img src="assets/screenshots/agenda.png" width="760" alt="Agenda da MomAI"></p>
-<p align="center"><img src="assets/screenshots/store.png" width="760" alt="Loja da MomAI"></p>
+<p align="center"><img src="assets/screenshots/grouped.jpg" width="880" alt="Chat, notas, agenda e loja da MomAI"></p>
 
 ## Extensões oficiais
 
